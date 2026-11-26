@@ -1,0 +1,1 @@
+- [x] Dependabot alerts fixed (npm audit fix: vite, postcss, nanoid, js-yaml and others)
