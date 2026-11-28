@@ -14,10 +14,8 @@ Prod: https://seljenes.no/fmimporter
 ## Later
 
 ## Done
-- [x] Cloudflare Web Analytics live since deploy day 2026-10-28 (`cf-analytics.js` loads on the live site)
-- [x] Cloudflare Web Analytics (2026-10-28, committed, not pushed yet): `app/public/cf-analytics.js` (loaded from
-      `app/index.html`) starts the cookieless counter after page load, on fmimporter.netlify.app and seljenes.no only;
-      CSP allows it. GoatCounter removed (script tag and its CSP entries), so there is one counter like on the other sites
+- [x] Cloudflare Web Analytics live since 2026-10-28
+- [x] Cloudflare Web Analytics added; GoatCounter removed, so there is one counter
 - [x] FM HTML import, multi-season tracking with attribute-change highlighting
 - [x] Analytics (development potential, superstar probability, keep/sell) + DEVELOP/KEEP/MONITOR/SELL recommendations
 - [x] Drag-and-drop squad builder, player detail screen, JSON export/import
