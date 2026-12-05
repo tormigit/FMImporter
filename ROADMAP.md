@@ -6,6 +6,7 @@ Summary: Client-side web app to import Football Manager squad exports, track pla
 Run: `npm run dev`
 Repo: https://github.com/tormigit/FMImporter
 Prod: https://seljenes.no/fmimporter
+Uses: seljenes.no (public address), Stripe (donation link)
 
 ## Now
 
