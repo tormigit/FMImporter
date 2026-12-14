@@ -470,7 +470,7 @@ function App() {
             />
           </label>
           <a
-            href="https://buy.stripe.com/7sY3cvaRy83Xfc5dZ0bQY0k"
+            href="https://buymeacoffee.com/seljesoft"
             target="_blank"
             rel="noopener noreferrer"
             className="flex flex-col items-center justify-center bg-amber-500 hover:bg-amber-400 text-white px-2 py-1.5 rounded-md text-center transition-colors select-none"
