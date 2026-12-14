@@ -1,1 +1,2 @@
+- [x] Drag-and-drop squad builder, player detail screen, JSON export/import
 - [x] Dependabot alerts fixed (npm audit fix: vite, postcss, nanoid, js-yaml and others)
